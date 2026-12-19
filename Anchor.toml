@@ -1,0 +1,19 @@
+[toolchain]
+anchor_version = "1.1.2"
+
+[features]
+resolution = true
+skip-lint = false
+
+[programs.localnet]
+relief_escrow = "Fm16TZkm48r82AvkE771XCcqdkhvAYi6ty5TAMxv7C6k"
+
+[programs.devnet]
+relief_escrow = "Fm16TZkm48r82AvkE771XCcqdkhvAYi6ty5TAMxv7C6k"
+
+[provider]
+cluster = "devnet"
+wallet = "~/.config/solana/id.json"
+
+[scripts]
+test = "cargo test -p relief_escrow"

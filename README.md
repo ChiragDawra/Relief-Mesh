@@ -49,6 +49,14 @@ ReliefMesh helps local relief organizations turn fragmented emergency requests i
 7. Build dashboards and a complete demo flow.
 8. Run the acceptance checklist in `docs/PRD.md` and rehearse `docs/DEMO_SCRIPT.md`.
 
+## Build status
+
+| Phase | State |
+|---|---|
+| 0–3: monorepo, Supabase workflow, case lifecycle API + web, bounded AI triage | Done (`npm test`, `npm run test:ai`) |
+| 4: Anchor escrow program (`programs/relief_escrow`) | Done: all ESCROW_SPEC §6 tests pass with `cargo test -p relief_escrow`; Devnet deploy pending (see `docs/ENV_SETUP.md`) |
+| 5–8: wallet funding, delivery + release in the API/web, chain verification, polish | Not started |
+
 ## Scope discipline
 
 The winning demonstration is one complete case lifecycle, not many unfinished screens:
