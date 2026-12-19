@@ -23,18 +23,22 @@
 
 ## Anchor program
 
-- [ ] Case creation uses unique opaque hash.
-- [ ] Wrong authority cannot create/release.
-- [ ] Wrong mint rejected.
-- [ ] Wrong token account owner rejected.
-- [ ] Exact amount funding succeeds.
-- [ ] Under/over funding rejected.
-- [ ] Funding after expiry rejected.
-- [ ] Release before funding rejected.
-- [ ] Release to any supplier other than configured supplier rejected.
-- [ ] Repeat release rejected.
-- [ ] Evidence hash recorded.
-- [ ] If refund shipped: only donor after expiry can refund once.
+Covered by `programs/relief_escrow/tests/escrow.rs` (`cargo test -p relief_escrow`, 24 tests).
+
+- [x] Case creation uses unique opaque hash.
+- [x] Wrong authority cannot create/release.
+- [x] Wrong mint rejected.
+- [x] Wrong token account owner rejected.
+- [x] Exact amount funding succeeds.
+- [x] Under/over funding rejected.
+- [x] Funding after expiry rejected.
+- [x] Release before funding rejected.
+- [x] Release to any supplier other than configured supplier rejected.
+- [x] Repeat release rejected.
+- [x] Evidence hash recorded.
+- [x] If refund shipped: only donor after expiry can refund once.
+- [x] Config: only the upgrade authority can set the allowed mint, once; 6-decimal mint required.
+- [x] Release is allowed exactly at expiry and rejected after it; zero evidence hash rejected; wrong vault rejected.
 
 ## End-to-end demo
 
